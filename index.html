@@ -492,7 +492,7 @@ footer{border-top:1px solid var(--border);margin-top:40px;position:relative}
     </span>
     <span class="chip">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h7l-1 8 10-12h-7l1-8z"/></svg>
-      <span id="projectCount">7</span>&nbsp;public projects
+      <span id="projectCount">8</span>&nbsp;public projects
     </span>
     <span class="chip">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-5.6-7-11a7 7 0 0 1 14 0c0 5.4-7 11-7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>
@@ -636,12 +636,28 @@ footer{border-top:1px solid var(--border);margin-top:40px;position:relative}
       </div>
     </a>
 
-    <a class="card private reveal" href="https://life.mihaitinca.com/" target="_blank" rel="noopener" style="--g1:#6366f1;--g2:#4338ca;transition-delay:.63s">
+    <a class="card reveal" href="history-of-christianity/" style="--g1:#c26d47;--g2:#28796b;transition-delay:.63s">
+      <div class="card-top">
+        <div class="icon-tile">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a13 13 0 0 0 0 18M12 3a13 13 0 0 1 0 18"/></svg>
+        </div>
+        <span class="card-num">08</span>
+      </div>
+      <h3>Itinerar · History of Christianity</h3>
+      <p class="desc">Interactive historical atlas tracing two millennia of Christianity across 54 documented landmarks, satellite &amp; physical maps, timeline replay, and bilingual RO / EN support.</p>
+      <div class="tags"><span class="tag">Atlas</span><span class="tag">History</span><span class="tag">Interactive Map</span><span class="tag">RO / EN</span></div>
+      <div class="card-foot">
+        <span class="badge"><span class="dot"></span>ATLAS · 54 LANDMARKS</span>
+        <span class="arrow-btn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7"/><path d="M8.5 7H17v8.5"/></svg></span>
+      </div>
+    </a>
+
+    <a class="card private reveal" href="https://life.mihaitinca.com/" target="_blank" rel="noopener" style="--g1:#6366f1;--g2:#4338ca;transition-delay:.72s">
       <div class="card-top">
         <div class="icon-tile">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="10.5" width="14" height="9.5" rx="2.5"/><path d="M8 10.5V7a4 4 0 0 1 8 0v3.5"/><path d="M12 14.5v2.5"/></svg>
         </div>
-        <span class="card-num">08</span>
+        <span class="card-num">09</span>
       </div>
       <h3>Private Lab</h3>
       <p class="desc">Authenticated experiments and production builds hosted securely behind sign-in at life.mihaitinca.com.</p>
@@ -753,8 +769,8 @@ const SITE_CONFIG = {
    'https://formspree.io/f/xyzabc' or 'https://api.web3forms.com/submit' */
 const FORM_ENDPOINT = '';
 
-const ROTATOR_WORDS = ['world-clock','srl-launchpad-2026','micro-saas-research','ai-invoice-os','amtis-telemetry','project-meridian','trend-desk','something new…'];
-const PROJECT_COUNT = 7; /* 7 public projects + Private Lab portal */
+const ROTATOR_WORDS = ['world-clock','srl-launchpad-2026','micro-saas-research','ai-invoice-os','amtis-telemetry','project-meridian','trend-desk','history-of-christianity','something new…'];
+const PROJECT_COUNT = 8; /* 8 public projects + Private Lab portal */
 
 /* ── Wire every mailto / github link from config ── */
 const mailSubject = encodeURIComponent('Hello from ' + SITE_CONFIG.site);
